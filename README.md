@@ -1,5 +1,15 @@
 ### Hi there 👋
 
+I'm 
+
+```
+  _        _      _                    _   
+ | |_ _ __(_) ___| | ___   _ _ __ __ _| |_ 
+ | __| '__| |/ __| |/ / | | | '__/ _` | __|
+ | |_| |  | | (__|   <| |_| | | | (_| | |_ 
+  \__|_|  |_|\___|_|\_\\__, |_|  \__,_|\__|
+                       |___/               
+```
 <!--
 **trickyrat/trickyrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
