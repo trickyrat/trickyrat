@@ -1,26 +1,77 @@
 ### Hi there 👋
 
-I'm 
+I'm a Full-Stack engineer
 
 ```
-  _        _      _                    _   
- | |_ _ __(_) ___| | ___   _ _ __ __ _| |_ 
- | __| '__| |/ __| |/ / | | | '__/ _` | __|
- | |_| |  | | (__|   <| |_| | | | (_| | |_ 
-  \__|_|  |_|\___|_|\_\\__, |_|  \__,_|\__|
-                       |___/               
+   ___       ____   ___  _ 
+  / _ \__  _|___ \ / _ \/ |
+ | | | \ \/ / __) | | | | |
+ | |_| |>  < / __/| |_| | |
+  \___//_/\_\_____|\___/|_|
+                                   
 ```
-<!--
-**trickyrat/trickyrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Yes, that’s my code signature – autograph sessions available upon request.
 
-Here are some ideas to get you started:
+## 🧰 Tech Stack – The Weapons of Mass Creation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👅 Languages (I speak fluently, with accents)
+
+- Python – FastAPI, ML tutorials, and LeetCode therapy sessions
+- TypeScript – NestJS, plus more LeetCode (I swear I have a problem)
+- Java – Spring Boot, LeetCode, and occasional coffee brewing
+- C/C++ – JSON parser from scratch, because why not?
+- C# – ASP.NET Core, LeetCode (it’s an addiction)
+- Go – LeetCode (told you)
+- Rust – LeetCode + 2D graphics, for when I want to feel invincible
+- SQL – Designing databases that actually make sense (most of the time)
+
+### 🧩 Frameworks & Toolbox
+
+- Backend: FastAPI • NestJS • Spring Boot • ASP.NET Core
+- Frontend: React ⚛️, Angular 🅰️, Vue 🟢 – pick your poison
+- Databases: PostgreSQL • SQL Server • MongoDB • Redis
+- APIs: RESTful, OAuth2.0, Swagger/OpenAPI – I speak HTTP in my sleep
+- Data Science: Jupyter • ML tutorials • Generative AI for the curious
+- Graphics: 2D rendering with Rust/C++/C – because pixels need love too
+- Game: Godot
+
+### 💪 Where I Shine (like a freshly polished algorithm)
+
+- Competitive Programming & Algorithms – 7+ languages, countless LeetCode solutions. My GitHub is basically a LeetCode mirror.
+- Backend Engineering – From FastAPI to Spring Boot, I build backends that survive production (and my own tests).
+- Full-Stack Sorcery – REST APIs, OAuth, databases, entity frameworks – I connect the dots so you don't have to.
+- Machine Learning & AI – I teach computers to learn, and I teach humans to teach computers. Generative AI? Been there, prompted that.
+- Low-Level Wizardry – C/C++ memory management gives me a thrill (don't judge).
+- Polyglot Life – Jumping between languages is my cardio.
+
+📈 Bonus: Finance & Investing – Money Moves
+
+- Quantitative Analysis – I backtest strategies like I backtest API endpoints.
+- Portfolio Optimization – Because diversifying code is great, but diversifying assets is better.
+- Financial Modeling – I build models that predict returns (and occasionally my coffee budget).
+- Algorithmic Trading – Let the bots do the work while I review my trade logs.
+- Risk Management – I treat market risk like tech debt – identify, quantify, and mitigate.
+- Crypto & Traditional Markets – From stocks to DeFi, I speak both Wall Street and Silicon Valley.
+
+Basically, I can build your trading dashboard, optimize your portfolio, and then explain it all over a beer 🍺.
+
+### 🎨 My Development Vibe
+
+- Learning Machine – Always knee-deep in tutorials, courses, and new AI papers.
+- Problem Solver – Algorithmic thinking is my superpower (cape optional).
+- Practical Builder – I ship things that work, not just tech demos.
+- Versatile – I can switch from Rust to React to regression analysis in one sprint.
+
+### 🎯 Best Suited For
+
+- Backend Engineering (Python/TS/Java/C#) – I'll build your core services like a boss.
+- Full-Stack Development – From API design to UI integration, I'm your bridge.
+- Data Science & ML Projects – Let's make data tell stories (and money).
+- Algorithm-Heavy Roles – Bring on the whiteboards, I've been training for this.
+- Technical Leadership – I speak many languages, both human and machine.
+- Finance/Investment Tech – Fintech, quant, or portfolio tools – I've got the code and the charts.
+
+👾 Fun fact: I write code, break code, fix code, and then explain it to my rubber duck.  
+📫 Ping me if you need a backend, a model, or a stock pick – I'm your polyglot, polymath pal.  
+
+Let's build (and invest) something awesome! 🚀💰
